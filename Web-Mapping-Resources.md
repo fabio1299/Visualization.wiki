@@ -15,6 +15,8 @@
 
 [Mapbox vector tile sec](https://docs.mapbox.com/vector-tiles/specification/)
 
+[Geoserver Training Modules](https://geoserver.geo-solutions.it/edu/en/)
+
 [Geoserver WCS reference](https://docs.geoserver.org/stable/en/user/services/wcs/reference.html)
 
 [Geoserver Vector Tiles Tutorial](https://docs.geoserver.org/latest/en/user/extensions/vectortiles/tutorial.html)
